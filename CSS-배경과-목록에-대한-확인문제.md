@@ -15,7 +15,7 @@ background-repeat: repeat-y  세로방향으로 반복
 
 4.배경 이미지의 위치를 설정하는 데 사용하는 속성은 무엇인가? 그리고 그 사용법을 설명하시오.
 
-background-position center 
+background-position center top bottom left right inherit
 
 5.목록의 각 항목 앞에 글머리 이미지를 삽입하는 속성은 무엇인가? 그리고 그 사용법을 설명하시오.
 
